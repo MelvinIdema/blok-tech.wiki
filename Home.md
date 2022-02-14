@@ -51,5 +51,7 @@ Volgens de website van ETA lijkt ETA erg op EJS maar is het beter in een aantal 
 #### Marko
 Hier ben ik eigenlijk direct het meest enthousiast over. Elk HTML bestand is valide Marko, dus dat is echt heel fijn. Verder breid het HTML uit. Dus de leercurve is, vermoed ik, heel klein. Het lijkt ook echt veel op JSX; tenminste, op het eerste gezicht. Ook de progressive rendering is heel cool. 
 
+Bij het uitproberen van Marko kwam ik erachter dat je voor Marko een _bundler_ nodig hebt. Nu heb ik wel eens met WebPack gewerkt en een taskmanager als Gulp. Maar heb ik niet veel ervaring met het zelf instellen van een bundler. Zeker niet op de server-side. Leuke uitdaging wel.
+
 #### Mijn Keuze
-Ik heb al eerder gewerkt met Handlebars en EJS en vond beide eigenlijk niet heel intuïtief werken. Met Marko heb ik nog niet eerder gewerkt maar het klinkt veelbelovend. Daarom kies ik voor Marko als m'n templating engine. 
+Ik heb al eerder gewerkt met Handlebars en EJS en vond beide eigenlijk niet heel intuïtief werken. Met Marko heb ik nog niet eerder gewerkt maar het klinkt veelbelovend en uitdagend. Daarom kies ik voor Marko als m'n templating engine. 

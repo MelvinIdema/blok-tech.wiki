@@ -42,16 +42,19 @@ De top 5 Templating Engines zijn:
 4. Mustache
 5. Marko
 
-#### Handlebars 
+##### Handlebars 
 Handlebars is gebaseerd op Mustache. Ik ben het eens met Handlebars op het punt dat logica apart van de view moet staan. Naast dat deze enorm populair is lijkt mij dit een goede keus. Het lijkt ook wel een beetje op JSX `{{ variable }}` wat ik fijn vind. Alleen de niet ontsnapbare logica vind ik onlogisch. `{{#each people}}`. Heel lelijk. Hopelijk lost een andere populaire Templating Engine dit wel netjes op. 
 
-#### ETA
+##### ETA
 Volgens de website van ETA lijkt ETA erg op EJS maar is het beter in een aantal punten. Voornamelijk compiling en rendering tijd. Dus naast Mustache kan ik ook EJS afstrepen. Aangezien ETA populairder is dan EJS. Ik vind het fijn bij ETA dat je 'gewoon' Javascript kunt schrijven in je view. Zeker een pluspunt! 
 
-#### Marko
+##### Marko
 Hier ben ik eigenlijk direct het meest enthousiast over. Elk HTML bestand is valide Marko, dus dat is echt heel fijn. Verder breid het HTML uit. Dus de leercurve is, vermoed ik, heel klein. Het lijkt ook echt veel op JSX; tenminste, op het eerste gezicht. Ook de progressive rendering is heel cool. 
 
 Bij het uitproberen van Marko kwam ik erachter dat je voor Marko een _bundler_ nodig hebt. Nu heb ik wel eens met WebPack gewerkt en een taskmanager als Gulp. Maar heb ik niet veel ervaring met het zelf instellen van een bundler. Zeker niet op de server-side. Leuke uitdaging wel.
 
-#### Mijn Keuze
+##### Mijn Keuze
 Ik heb al eerder gewerkt met Handlebars en EJS en vond beide eigenlijk niet heel intuïtief werken. Met Marko heb ik nog niet eerder gewerkt maar het klinkt veelbelovend en uitdagend. Daarom kies ik voor Marko als m'n templating engine. 
+
+#### Bundlers
+Omdat Marko niet werkt zonder een Javascript Bundler ben ik gaan onderzoeken welke bundler het beste is. Uit m'n verleden weet ik dat Webpack echt een hel kan zijn om op te zetten en Marko gebruikt zelf _Vite_ voor het bundelen in haar documentatie. Van Vite heb ik nog niet eerder gehoord, maar de documentatie klinkt veel belovend (nieuw, is gebaseerd op nieuwe javascript met ES6 modules). 

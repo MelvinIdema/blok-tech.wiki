@@ -4,7 +4,7 @@
 
 ## Brainstorm
 
-![https://github.com/MelvinIdema/blok-tech/blob/main/wiki/CamScanner_02-07-2022_11.28n_1.jpg?raw=true](Procesboek%20Project%20Tech%2039ff6554bebf4e6a8fb298dd8ae2e2e5/CamScanner_02-07-2022_11.28n_1.jpg)
+![https://github.com/MelvinIdema/blok-tech/blob/main/wiki/CamScanner_02-07-2022_11.28n_1.jpg?raw=true](https://github.com/MelvinIdema/blok-tech/blob/main/wiki/CamScanner_02-07-2022_11.28n_1.jpg?raw=true)
 
 ## Job Stories
 
@@ -25,4 +25,4 @@
 
 ## Wireflow
 
-![https://github.com/MelvinIdema/blok-tech/blob/main/wiki/Untitled_Diagram.jpg?raw=true](Procesboek%20Project%20Tech%2039ff6554bebf4e6a8fb298dd8ae2e2e5/Untitled_Diagram.jpg)
+![https://github.com/MelvinIdema/blok-tech/blob/main/wiki/Untitled_Diagram.jpg?raw=true](https://github.com/MelvinIdema/blok-tech/blob/main/wiki/Untitled_Diagram.jpg?raw=true)

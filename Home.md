@@ -4,7 +4,7 @@
 
 ## Brainstorm
 
-![CamScanner 02-07-2022 11.28n_1.jpg](Procesboek%20Project%20Tech%2039ff6554bebf4e6a8fb298dd8ae2e2e5/CamScanner_02-07-2022_11.28n_1.jpg)
+![wiki/CamScanner 02-07-2022 11.28n_1.jpg](Procesboek%20Project%20Tech%2039ff6554bebf4e6a8fb298dd8ae2e2e5/CamScanner_02-07-2022_11.28n_1.jpg)
 
 ## Job Stories
 
@@ -25,4 +25,4 @@
 
 ## Wireflow
 
-![Untitled Diagram.jpg](Procesboek%20Project%20Tech%2039ff6554bebf4e6a8fb298dd8ae2e2e5/Untitled_Diagram.jpg)
+![wiki/Untitled Diagram.jpg](Procesboek%20Project%20Tech%2039ff6554bebf4e6a8fb298dd8ae2e2e5/Untitled_Diagram.jpg)

@@ -28,3 +28,28 @@ Mijn doelgroep zijn dierenasielen en wanna-be huisdiereigenaren.
 
 ### De Idee
 Het concept is een matching app voor asieldieren en wanna-be huisdiereigenaren. Een dierenasiel kan een profiel aanmaken voor de asieldieren en daarbij informatie toevoegen. Wanna-be huisdiereneigenaren kunnen ook een profiel aanmaken en daarbij aangeven waar zij naar opzoek zijn en informatie over zichzelf toevoegen. Als de informatie en vereisten matchen krijgen beide profielen een melding -> het is een match!
+
+## Week 2
+
+### Templating Engines
+Ik heb al ervaring met React (JSX) en heb in het verleden gewerkt met PHP. Daarom zoek ik een intuïtieve templating engine die zoveel mogelijk lijkt op wat ik al ken. Hiermee verlaag ik m'n leercurve en kan ik sneller iets vets produceren. Ook wil ik een wat populairdere templating engine gebruiken zodat er veel documentatie beschikbaar is op internet en vrijwel alle beginners vragen al gesteld zijn op StackOverflow. 
+
+#### Top 5 Templating Engines.
+De top 5 Templating Engines zijn:
+1. Handlebars
+2. ETA
+3. EJS
+4. Mustache
+5. Marko
+
+#### Handlebars 
+Handlebars is gebaseerd op Mustache. Ik ben het eens met Handlebars op het punt dat logica apart van de view moet staan. Naast dat deze enorm populair is lijkt mij dit een goede keus. Het lijkt ook wel een beetje op JSX `{{ variable }}` wat ik fijn vind. Alleen de niet ontsnapbare logica vind ik onlogisch. `{{#each people}}`. Heel lelijk. Hopelijk lost een andere populaire Templating Engine dit wel netjes op. 
+
+#### ETA
+Volgens de website van ETA lijkt ETA erg op EJS maar is het beter in een aantal punten. Voornamelijk compiling en rendering tijd. Dus naast Mustache kan ik ook EJS afstrepen. Aangezien ETA populairder is dan EJS. Ik vind het fijn bij ETA dat je 'gewoon' Javascript kunt schrijven in je view. Zeker een pluspunt! 
+
+#### Marko
+Hier ben ik eigenlijk direct het meest enthousiast over. Elk HTML bestand is valide Marko, dus dat is echt heel fijn. Verder breid het HTML uit. Dus de leercurve is, vermoed ik, heel klein. Het lijkt ook echt veel op JSX; tenminste, op het eerste gezicht. Ook de progressive rendering is heel cool. 
+
+#### Mijn Keuze
+Ik heb al eerder gewerkt met Handlebars en EJS en vond beide eigenlijk niet heel intuïtief werken. Met Marko heb ik nog niet eerder gewerkt maar het klinkt veelbelovend. Daarom kies ik voor Marko als m'n templating engine. 

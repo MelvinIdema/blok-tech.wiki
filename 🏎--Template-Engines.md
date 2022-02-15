@@ -32,3 +32,5 @@ Uiteindelijk heb ik Marko aan de praat gekregen, maar vind ik de boel zo omslach
 
 ### Toch weer een probleem.
 Bij het gebruik van Mustache stuitte ik toch weer op een probleem. Het is namelijk zo dat je geen subfolders kunt gebruiken voor je partials. Dus alles wordt in één grote hoop geflikkerd in je partials map. Ik vind structuur in een project heel belangrijk en dus valt Mustache eigenlijk af. Jammer. ETA wordt _maar_ 127 duizend keer per dag gedownload op NPM tegen over de miljoenen keren van EJS. Dus ik geef EJS toch een kans. Misschien dat de _custom delimiters_ een optie kunnen bieden om EJS wat aantrekkelijker te maken.
+
+**Rectificatie: Dit probleem is wellicht opgelost. Toch laat ik dit nog even staan.**

@@ -20,7 +20,27 @@
 ![https://github.com/MelvinIdema/blok-tech/blob/main/wiki/Untitled_Diagram.jpg?raw=true](https://github.com/MelvinIdema/blok-tech/blob/main/wiki/Untitled_Diagram.jpg?raw=true)
 
 ### Target Audience
-Mijn doelgroep zijn dierenasielen en wanna-be huisdiereigenaren.
+**Wanna-be Huisdiereigenaren**
+
+#### Redenen voor een huisdier
+Volgens de website animalfreedom.org zijn er 5 belangrijke redenen waarom mensen een huisdier zouden willen:
+- Gezelschap
+- Het leggen van sociale contacten
+- Status
+- Mooi, leuk of interessant vinden
+- Als tijdverdrijf
+
+Wel of niet een huisdier aanschaffen? (z.d.). Animal Freedom. Geraadpleegd op 16 februari 2022, van https://animalfreedom.org/paginas/opinie/huisdieren/waarom_wil_de_mens_een_huisdier.html
+
+#### Waar mensen vaak op letten zijn de volgende zaken:
+- In het geval van kinderen: Kan dit huisdier met kinderen omgaan?
+- Aanschafbedrag
+- Belasting
+- Onderhoud
+- Karakter
+- Grootte
+
+Het is lastig om vanuit het perspectief van een wanna-be huisdiereigenaar informatie te vinden online. Vrijwel alle informatie is afkomstig van dierenasielen en -fokkers. 
 
 ### De Idee
 Het concept is een matching app voor asieldieren en wanna-be huisdiereigenaren. Een dierenasiel kan een profiel aanmaken voor de asieldieren en daarbij informatie toevoegen. Wanna-be huisdiereneigenaren kunnen ook een profiel aanmaken en daarbij aangeven waar zij naar opzoek zijn en informatie over zichzelf toevoegen. Als de informatie en vereisten matchen krijgen beide profielen een melding -> het is een match!

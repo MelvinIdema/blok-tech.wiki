@@ -61,5 +61,8 @@ Verder hoef ik eigenlijk niets in te vullen over mijzelf. Wellicht onhandig voor
 
 Al met al is de onboarding iets waar ik van kan leren en de duidelijke illustraties zijn ook een must. Maar mag het geheel iets meer gericht op het toekomstige baasje. Want ook de asieldieren hebben eisen!
 
+### Wireframe Sketches
+![https://github.com/MelvinIdema/blok-tech/blob/main/wiki/CamScanner%2002-16-2022%2016.00n_1.jpg?raw=true](https://github.com/MelvinIdema/blok-tech/blob/main/wiki/CamScanner%2002-16-2022%2016.00n_1.jpg?raw=true)
+
 ### De Idee
 Het concept is een matching app voor asieldieren en wanna-be huisdiereigenaren. Een dierenasiel kan een profiel aanmaken voor de asieldieren en daarbij informatie toevoegen. Wanna-be huisdiereneigenaren kunnen ook een profiel aanmaken en daarbij aangeven waar zij naar opzoek zijn en informatie over zichzelf toevoegen. Als de informatie en vereisten matchen krijgen beide profielen een melding -> het is een match!

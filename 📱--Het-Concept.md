@@ -42,5 +42,23 @@ Wel of niet een huisdier aanschaffen? (z.d.). Animal Freedom. Geraadpleegd op 16
 
 Het is lastig om vanuit het perspectief van een wanna-be huisdiereigenaar informatie te vinden online. Vrijwel alle informatie is afkomstig van dierenasielen en -fokkers. 
 
+### Apps
+Het concept is niet nieuw en al vaker geprobeerd. Zo heb je bijvoorbeeld een Litouwse app die zichzelf "[de tinder voor asielhonden](https://apnews.com/article/oddities-business-europe-lifestyle-animals-196fe8e233784cc3bba697e21c4198d1)" noemt. De app bestaat ook nog steeds. Dus die heb ik even gedownload.
+
+Helaas laat mijn Litouws te weten over; had ik toch maar m'n tijd in Litouws gestopt in plaats van Spaans. 
+
+[Onboarding plaatje]
+Hun onboarding is erg on-point - denk ik. Duidelijke illustraties die zelfs voor een lompe Hollander als ik laten weten hoe de app werkt. 
+
+[Keuze Plaatje]
+Volgens mij is dit scherm bedoeld om een keuze te maken tussen kates en sunys. De duidelijke illustraties zijn echt een uitkomst hier; anders had ik nooit kunnen raden wat een suny is. In ieder geval gaan we daar voor.
+
+[TinderScherm Plaatje]
+Nu komt het swipen! Helaas kan ik de lieve beestjes niet echt adopteren. Maar ik zie hier wel gelijk een verbetering. De app ademt namelijk niet en de knoppen zouden ook wel wat groter mogen. De tinder-like swipe gestures voelen wel heel natuurlijk. Maar alles valt of staat met de foto van het beestje. Mocht er geen dure fotograaf in het asiel zijn kan dit echt wel zorgen voor minder "likes". 
+
+Verder hoef ik eigenlijk niets in te vullen over mijzelf. Wellicht onhandig voor het asiel; hoe weet je of dit baasje ook echt bij het beestje past?
+
+Al met al is de onboarding iets waar ik van kan leren en de duidelijke illustraties zijn ook een must. Maar mag het geheel iets meer gericht op het toekomstige baasje. Want ook de asieldieren hebben eisen!
+
 ### De Idee
 Het concept is een matching app voor asieldieren en wanna-be huisdiereigenaren. Een dierenasiel kan een profiel aanmaken voor de asieldieren en daarbij informatie toevoegen. Wanna-be huisdiereneigenaren kunnen ook een profiel aanmaken en daarbij aangeven waar zij naar opzoek zijn en informatie over zichzelf toevoegen. Als de informatie en vereisten matchen krijgen beide profielen een melding -> het is een match!

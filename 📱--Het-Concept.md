@@ -47,13 +47,14 @@ Het concept is niet nieuw en al vaker geprobeerd. Zo heb je bijvoorbeeld een Lit
 
 Helaas laat mijn Litouws te weten over; had ik toch maar m'n tijd in Litouws gestopt in plaats van Spaans. 
 
-[Onboarding plaatje]
+![https://github.com/MelvinIdema/blok-tech/blob/main/wiki/IMG_6995.PNG?raw=true](https://github.com/MelvinIdema/blok-tech/blob/main/wiki/IMG_6995.PNG?raw=true)
+
 Hun onboarding is erg on-point - denk ik. Duidelijke illustraties die zelfs voor een lompe Hollander als ik laten weten hoe de app werkt. 
 
-[Keuze Plaatje]
+![https://github.com/MelvinIdema/blok-tech/blob/main/wiki/IMG_6996.PNG?raw=true](https://github.com/MelvinIdema/blok-tech/blob/main/wiki/IMG_6996.PNG?raw=true)
 Volgens mij is dit scherm bedoeld om een keuze te maken tussen kates en sunys. De duidelijke illustraties zijn echt een uitkomst hier; anders had ik nooit kunnen raden wat een suny is. In ieder geval gaan we daar voor.
 
-[TinderScherm Plaatje]
+![https://github.com/MelvinIdema/blok-tech/blob/main/wiki/IMG_6997.PNG?raw=true](https://github.com/MelvinIdema/blok-tech/blob/main/wiki/IMG_6997.PNG?raw=true)
 Nu komt het swipen! Helaas kan ik de lieve beestjes niet echt adopteren. Maar ik zie hier wel gelijk een verbetering. De app ademt namelijk niet en de knoppen zouden ook wel wat groter mogen. De tinder-like swipe gestures voelen wel heel natuurlijk. Maar alles valt of staat met de foto van het beestje. Mocht er geen dure fotograaf in het asiel zijn kan dit echt wel zorgen voor minder "likes". 
 
 Verder hoef ik eigenlijk niets in te vullen over mijzelf. Wellicht onhandig voor het asiel; hoe weet je of dit baasje ook echt bij het beestje past?

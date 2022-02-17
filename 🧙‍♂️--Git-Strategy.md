@@ -20,6 +20,7 @@ Zet een _checkpoint_ en voegt de commit toe aan de repository.
 git log
 ```
 Laat alle gedane commits zien.
+
 ## Atomic Commits
 
 Aangezien Git al meer dan 15 jaar bestaat en wij programmeurs standaarden fantastisch vinden ontkomt ook de `git commit` niet aan deze standaarddrang. 
@@ -32,6 +33,9 @@ Daarnaast is er veel discussie over het gebruik van de tegenwoordige tijd vs de 
 ```
 Change 🧙‍♂️ Git Strategy wiki page
 ```
+
+### Whoops, you've made a mistake
+Door `--amend` (letterlijke vertaling: wijzigen) kun je de vorige commit wijzigen. Dit is handig bij het vergeten van een bestand of als er nog een kleine fix in je feature nodig was.
 
 <!--
 

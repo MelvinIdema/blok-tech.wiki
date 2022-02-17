@@ -13,9 +13,9 @@ git add <filename>
 ```
 Voegt bestanden toe aan de _staging_ sectie van Git om later te committen. 
 ```
-git commit -m <short message in present tense>
+git commit [-a] -m <short message in present tense>
 ```
-Zet een _checkpoint_ en voegt de commit toe aan de repository. 
+Zet een _checkpoint_ en voegt de commit toe aan de repository. [-a] kan gebruikt worden om de add stap over te slaan.
 ```
 git log
 ```

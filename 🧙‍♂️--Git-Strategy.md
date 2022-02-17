@@ -37,6 +37,31 @@ Change 🧙‍♂️ Git Strategy wiki page
 ### Whoops, you've made a mistake
 Door `--amend` (letterlijke vertaling: wijzigen) kun je de vorige commit wijzigen. Dit is handig bij het vergeten van een bestand of als er nog een kleine fix in je feature nodig was.
 
+## Branches
+Met Git heb je toegang tot een 'branches' functionaliteit waarin je kunt aftakken van je codebase om features te maken, bugs op te lossen of experimenten te doen. De `master` of `main` branch wordt vaak gebruikt als de _source of truth_ waarin de code perfect is. 
+
+### Mergen
+Deze branches kun je vervolgens weer _samenvoegen_ door de `git merge` command. Je hebt 3 verschillende soorten merges:
+
+#### Fast-Forward
+Wanneer er niets nieuws gecommit is in de branch waar je naartoe merged, dan loopt deze als het ware gewoon achter op de branch die gemerged wordt. Git kan daarom gewoon de HEAD verplaatsen naar de laatste commit van de branch die gemerged wordt. Het "spoelt vooruit". 
+
+#### Merge Commit
+Wanneer er wel iets gecommit is in zowel de branch waar je naartoe merged als de branch die gemerged wordt; maar geen aanpassingen die in conflict zijn met elkaar. Maakt Git een nieuwe commit voor je aan die wijst naar de laatste commit van beide branches. 
+
+#### Merge Conflicts
+Wanneer in beide branches hetzelfde bestand is gewijzigd krijg je een merge conflict. Git kan niet voor jou bepalen wat hij moet houden en wat hij moet verwijderen. Daarom wordt je gevraagd dit handmatig te doen. In het conflicterende bestand staan zogenoemde _markers_
+```
+<<<<<<< HEAD:file.txt
+Hello world
+=======
+Goodbye
+>>>>>>> 77976da35a11db4580b80ae27e8d65caf5208086:file.txt
+```
+Bron: https://stackoverflow.com/questions/7901864/git-conflict-markers
+
+Waarin de head de current branch is en het onderste de branch waarmee je probeert te mergen. Na het verwijderen van de markers kun je een nieuwe commit plaatsen om de merge te voltooien.
+
 <!--
 
 ## Favorite Git Commands

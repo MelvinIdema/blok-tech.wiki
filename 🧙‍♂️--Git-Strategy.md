@@ -7,17 +7,30 @@ Een typische Git workflow bestaat uit de 4 voornaamste commando's:
 ```
 git status
 ```
-
+Laat zien welke bestanden gewijzigd, verwijderd, toegevoegd of _untracked_ zijn.
 ```
 git add <filename>
 ```
-
+Voegt bestanden toe aan de _staging_ sectie van Git om later te committen. 
 ```
 git commit -m <short message in present tense>
 ```
-
+Zet een _checkpoint_ en voegt de commit toe aan de repository. 
 ```
 git log
+```
+Laat alle gedane commits zien.
+## Atomic Commits
+
+Aangezien Git al meer dan 15 jaar bestaat en wij programmeurs standaarden fantastisch vinden ontkomt ook de `git commit` niet aan deze standaarddrang. 
+
+Zo moet een commit zich focussen op maar 1 ding: Een bug, een feature of een fix. Zodat, wanneer je bijvoorbeeld terug moet naar een commit of een commit moet ongedaan maken je niet allerlei randzaken daarbij ook ongedaan maakt. 
+
+### De tegenwoordige tijd
+Daarnaast is er veel discussie over het gebruik van de tegenwoordige tijd vs de verleden tijd. `Make bar do foo` of `Made bar do foo`. Git zelf gebruikt de tegenwoordige tijd; maar er zijn ook goede argumenten voor de verleden tijd. Zoals in [dit artikel](https://medium.com/@corrodedlotus/which-tense-should-be-used-on-a-git-commit-message-121cb641134b). Waarin de auteur pleit voor het gebruik van de verleden tijd. Aangezien Git zelf de tegenwoordige tijd gebruikt ga ik die ook gebruiken.
+
+```
+Change 🧙‍♂️ Git Strategy wiki page
 ```
 
 <!--

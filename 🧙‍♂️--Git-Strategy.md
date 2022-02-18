@@ -80,6 +80,10 @@ Ditzelfde principe werkt ook tussen twee commits. Door i.p.v de branch namen de 
 ### CLI vs. GUI
 [Git Kraken] VS [CLI]
 
+## Stashing
+Terwijl je bezig bent met een bepaalde feature, bugfix of experiment kan het nog wel eens voorkomen dat je nog niet klaar bent om te committen; maar wel iets anders moet gaan doen. Bijvoorbeeld naar een andere branch toe om wat te fixen. Of snel een kleine commit maken. Je kunt dan je unstaged én staged veranderingen opslaan in de _stash_. Door middel van: `git stash` sla je de veranderingen op en draait Git de veranderingen terug naar de laatste commit. Wanneer je klaar bent en weer je huidige werk terug wilt. Kun je `git stash pop` doen.
+
+
 <!--
 
 ## Favorite Git Commands

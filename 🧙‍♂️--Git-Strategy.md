@@ -77,6 +77,9 @@ Wat ook belachelijk handig is is het verschil zien tussen twee branches. Dit doe
 ### Veranderingen tussen twee commits
 Ditzelfde principe werkt ook tussen twee commits. Door i.p.v de branch namen de commit hashes in te voeren. 
 
+### CLI vs. GUI
+[Git Kraken] VS [CLI]
+
 <!--
 
 ## Favorite Git Commands

@@ -62,6 +62,21 @@ Bron: https://stackoverflow.com/questions/7901864/git-conflict-markers
 
 Waarin de head de current branch is en het onderste de branch waarmee je probeert te mergen. Na het verwijderen van de markers kun je een nieuwe commit plaatsen om de merge te voltooien.
 
+## Diffing
+`git diff <filename>` is ook weer zo'n command waar ik nog nooit van gehoord had. Maar echt ontzettend handig is. Met diff - voor **diff**erence - kun je namelijk het verschil zien tussen het bestand in je working directory (unstaged) en de vorige versie van een bestand. 
+
+### git diff HEAD
+HEAD is een optie die je mee kunt geven aan de diff command en laat alle veranderingen, staged of unstaged, zien vanaf de laatste commit. 
+
+### git diff --staged
+Waar HEAD alle veranderingen laat zien, staged of unstaged, laat je met de `--staged` optie alleen de veranderingen zien in de staged files. Dus niet die in je working directory.
+
+### Veranderingen tussen twee branches
+Wat ook belachelijk handig is is het verschil zien tussen twee branches. Dit doe je simpel door `git diff branch1..branch2` als command in te voeren. Vervolgens laat git alle verschillen zien tussen de twee branches.
+
+### Veranderingen tussen twee commits
+Ditzelfde principe werkt ook tussen twee commits. Door i.p.v de branch namen de commit hashes in te voeren. 
+
 <!--
 
 ## Favorite Git Commands

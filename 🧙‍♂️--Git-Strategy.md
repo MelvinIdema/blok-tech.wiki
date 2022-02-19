@@ -83,6 +83,25 @@ Ditzelfde principe werkt ook tussen twee commits. Door i.p.v de branch namen de 
 ## Stashing
 Terwijl je bezig bent met een bepaalde feature, bugfix of experiment kan het nog wel eens voorkomen dat je nog niet klaar bent om te committen; maar wel iets anders moet gaan doen. Bijvoorbeeld naar een andere branch toe om wat te fixen. Of snel een kleine commit maken. Je kunt dan je unstaged én staged veranderingen opslaan in de _stash_. Door middel van: `git stash` sla je de veranderingen op en draait Git de veranderingen terug naar de laatste commit. Wanneer je klaar bent en weer je huidige werk terug wilt. Kun je `git stash pop` doen.
 
+## Time Travelling &  Undoing Changes
+### Time Travelling
+Wat Git natuurlijk zo'n mooi stukje software maakt is dat je al die checkpoints krijgt. Je kunt precies, door de tijd heen, zien welke veranderingen gedaan zijn en wanneer. En je kunt ook "terugspoelen" naar die veranderingen. Het enige wat je nodig hebt is de eerste 7 cijfers van de hash van de commit waar je naar toe wilt. Die je kunt vinden met `git log --oneline`. Of gewoon `git log` natuurlijk. 
+
+Vervolgens kun je, net als bij een branch, switchen naar die commit met de `git checkout` command.
+
+### Undoing Changes
+Je kunt je complete working directory switchen naar een commit of een branch. Maar ook een specifiek bestand. Met diezelfde `git checkout` command. Als je bijvoorbeeld aanpassingen gedaan hebt aan je server.js en perongeluk er een enorm zooitje van gemaakt hebt. Geen paniek! `git checkout HEAD server.js` draait alle veranderingen terug naar de laatste commit. HEAD verwijst hierbij naar de laatste commit. Daar waar de HEAD naartoe wijst. Maar dit zou ook een branch kunnen zijn of een commit hash. Best handig dus!
+
+### Nieuwe Command
+#### Git Restore
+Git heeft recent een nieuwe command toegevoegd: `git restore`. Dit is hetzelfde als `git checkout HEAD` maar dan simpeler. Als je vanaf een commit of branch wilt restoren. Gebruik je de `--source` optie. `git restore --source HEAD~1 server.js`
+
+### Git Reset
+Stel je voor. Je bent keihard bezig geweest en hebt netjes al je veranderingen gecommit. Met paniekerige ogen kijk je naar de terminal: "Shit! 😱 Ik zit in de production branch.". Daar hebben de slimme mensen bij Git ook aan gedacht. `git reset <commit>`. Hiermee verwijder je alle commits tot die bepaalde commit. Waarbij je werk wel opgeslagen blijft! Die zijn namelijk nog steeds in je working directory. 
+Wil je dit niet en wil je echt alle veranderingen kwijt? Dan kun je de `--hard` optie gebruiken.
+
+#### Maar mijn collega's dan?
+Het probleem bij `git reset` is dat git doet alsof de commits niet gemaakt zijn. Dit kan problemen opleveren als je in een team werkt. En er ineens commits verdwenen zijn. Maar niet getreurd, `git revert` to the rescue! Die maakt namelijk een nieuwe commit waarin de veranderingen van een andere commit ongedaan gemaakt worden. Snap jij het nog?
 
 <!--
 

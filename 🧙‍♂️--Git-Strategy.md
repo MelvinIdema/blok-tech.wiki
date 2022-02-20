@@ -123,16 +123,16 @@ Dit in tegenstelling tot de `git pull` command. Deze update de HEAD branch, of t
 ### Voordat je pushed
 Voordat je pusht naar een remote repository is het verstandig om altijd eerst te pullen. Zo weet je of er conflicts ontstaan en kun je die gelijk oplossen,=.
 
-<!--
+# Git(hub) Workflows
 
-## Favorite Git Commands
-In de Katacoda tutorial scenario 2 hebben we geleerd over de `git difftool` command. Dit voelt als een minimale variant van een git GUI en hier wist ik eerder nog niet van. Zeker mijn favoriete command. Ook `git revert <commit-ish>` is een fijne command aangezien je hiermee een commit kan ongedaan maken door een nieuwe commit te maken. Zo houd je de boel overzichtelijk. 
+## The Centralized Workflow
+_The Centralized Workflow_ is een manier van (samen)werken waarbij iedereen in het team op dezelfde branch werkt. De meest basale workflow mogelijk. Het fijne aan deze workflow is dat het heel simpel is; je werkt immers maar op één branch. Het nadeel is dat je een hoop tijd kwijt bent aan het oplossen van merge conflicts en je geen code kunt pushen tenzij het werkend is. Anders sloop je de hele codebase. Dus een teamgenoot laten kijken naar je code kan eigenlijk niet. Eigenlijk alleen mogelijk als je team heel klein is.
 
-## Strategie
-### Commit Early and Commit Often
-Seth Robertson adviseert in zijn [Git Best Practices](https://sethrobertson.github.io/GitBestPractices) om zo vroeg mogelijk en zo vaak mogelijk te committen. Dat ga ik zeker aanhouden. 
+## To the rescue: Feature Branches
+Niemand werkt op de default - master / main - branch. Maar werkt op een aparte feature branch. Bouw je een input component? input-component branch. Werk je aan een login feature? login branch! Hierbij is de main branch vrijgesteld van kapotte code en je kunt goed samenwerken met je team op meerdere features. 
 
-### Backups
-Verder adviseert Seth om ouderwetse backups te maken. Dit ga ik voortaan elke zondagavond doen door de git folder te kopieëren naar een lokale backups map. 
+### Pull Requests
+Één van de dingen die helpen bij de *feature branches* workflow zijn _pull requests_. Een methode waarbij je andere developers op de hoogte stelt van je nieuwe code. Je kunt er vervolgens over discussiëren, de code kan nog veranderd worden en vervolgens kan de feature branch gemerged worden in de main branch. _Dit is geen feature van Git maar van tools als Github en BitBucket._
 
---!>
+## Fork & Clone Workflow
+In plaats van één gecentraliseerde repository op Github; heeft elke developer een eigen repository op Github. Developers maken aanpassingen in hun eigen repository en pushen hun _forks_ naar de main repo door middel van pull requests. Deze workflow wordt vaak gebruikt in hele grote open-source projecten zoals React. Ook Forking is geen git feature, maar van Github zelf om samenwerking te faciliteren. 

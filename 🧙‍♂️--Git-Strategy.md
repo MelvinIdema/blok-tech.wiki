@@ -103,6 +103,26 @@ Wil je dit niet en wil je echt alle veranderingen kwijt? Dan kun je de `--hard` 
 #### Maar mijn collega's dan?
 Het probleem bij `git reset` is dat git doet alsof de commits niet gemaakt zijn. Dit kan problemen opleveren als je in een team werkt. En er ineens commits verdwenen zijn. Maar niet getreurd, `git revert` to the rescue! Die maakt namelijk een nieuwe commit waarin de veranderingen van een andere commit ongedaan gemaakt worden. Snap jij het nog?
 
+## Remote Repositories
+Als back-up en om goed samen te werken wordt er vrijwel altijd gebruik gemaakt van Remote Repositories zoals deze op Github.
+
+### Git Clone
+`git clone <repo>` is een commando die je gebruikt om een repository van het internet te downloaden naar jouw eigen machine.
+
+### Git Push
+`git push <remote> <branch>` _upload_ je git repository naar waar die op het internet opgeslagen staat. Zoals op Github. Waar `<remote> de bijnaam van je URL is en `<branch> de branch die je wilt pushen. `<branch>` hoeft in dit geval niet altijd dezelfde te zijn als op je lokale machine. door met een `:` te werken kun je andere namen gebruiken. Bijvoorbeeld je lokale `experimental-feature` naar je remote `cool-feature` branch. `experimental-feature:cool-feature`.
+
+#### Shortcut
+Je kunt ook de _upstream_ van je branch zetten met de `-u` optie. `git push -u origin master`. Hiermee verbind je de lokale master branch met de remote master branch. Waarna je gewoon `git push` kunt gebruiken. 
+
+## Fetching & Pulling
+`git fetch` haalt de veranderingen van de remote repository op maar integreert deze niet in je working directory. Dus je lokale repository weet er vanaf; maar de veranderingen zijn niet toegepast. 
+
+Dit in tegenstelling tot de `git pull` command. Deze update de HEAD branch, of te wel de working directory. Het is eigenlijk `git fetch` + `git merge`. 
+
+### Voordat je pushed
+Voordat je pusht naar een remote repository is het verstandig om altijd eerst te pullen. Zo weet je of er conflicts ontstaan en kun je die gelijk oplossen,=.
+
 <!--
 
 ## Favorite Git Commands

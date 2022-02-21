@@ -1,4 +1,4 @@
-Niet voor niets heeft deze pagina een tovenaartje 🧙‍♂️ als emoji. _Git_ kan namelijk nog wel eens aanvoelen als magie. In ieder geval voor mij. Zeker tijdens het lezen van de [Git Best Practices](https://sethrobertson.github.io/GitBestPractices) kwam ik erachter dat Git meer is dan commits, branches en repositories. _Diffing_, _stashing_, _squashing_, _tags_. Ik had werkelijk geen flauw benul. 
+Niet voor niets heeft deze pagina een tovenaartje 🧙‍♂️ als emoji. _Git_ kan namelijk nog wel eens aanvoelen als magie. In ieder geval voor mij. Zeker tijdens het lezen van de [Git Best Practices](https://sethrobertson.github.io/GitBestPractices) kwam ik erachter dat Git meer is dan commits, branches en repositories. _Diffing_, _stashing_, _rebasing_, _squashing_ en _tags_. Ik had werkelijk geen flauw benul. 
 
 Uitgelezen kans dus om eens wat dieper in Git te duiken. 
 

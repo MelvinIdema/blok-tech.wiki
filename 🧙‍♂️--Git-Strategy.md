@@ -140,7 +140,28 @@ In plaats van één gecentraliseerde repository op Github; heeft elke developer 
 # Rebasing
 Rebasing wordt gebruikt voor twee doeleinden: Als een alternatief voor merging én voor het opschonen van je repository. 
 
-## Het verschil tussen `git rebase` en `git merge`
+## Merging: Het verschil tussen `git rebase` en `git merge`
 Stel dat je werkt aan een zeer actief project waar meerdere keren per dag commits verschijnen op de main branch terwijl jij werkt aan een feature op een andere branch. Elke keer dat je merged, ontstaan er op jouw branch nieuwe _merge commits_ die je commit geschiedenis vervuilen. Rebasing, in plaats van merging, herschrijft de geschiedenis en propt je commits vooraan de commits van een andere branch. Je hebt nog steeds jouw commits met jouw aanpassingen, maar nu in een lineaire commit geschiedenis. `master-1, master-2, master-3, feature-1, feature-2, feature-3`. I.P.V: `master-1, feature-1-merge, master-2, feature-2-merge, master-3, feature-3`
 
 Eigenlijk worden je commits automatisch opnieuw gedaan door Git vanaf het eind van de andere branch. Dit herschrijft geschiedenis; dus zolang niemand anders de oude commits heeft kun je dit gebruiken. Anders wordt het een nachtmerrie.
+
+## Opschonen: Interactive Rebasing
+Maar het herschrijven van je git geschiedenis hoeft niet alleen te gebeuren bij het mergen van twee branches. Je kunt namelijk met de `-i` optie ook commits herschrijven, bestanden toevoegen of commits verwijderen. Mocht je dus vreselijke commits geschreven hebben, of je strategie aanpassen in de toekomst. Kun je terug in de tijd gaan om je commits te herschrijven. *zolang niemand anders deze commits op hun lokale repository hebben staan*.
+
+# Git Tags
+Een tag is een verwijzer, een soort _sticky note_, die verwijst naar een commit. Vaak gebruikt voor versie releases. Zoals bijvoorbeeld `v3.0.0`. Je markeert belangrijke momenten in je Git history. Je hebt twee soorten tags: lighweight tags en annotated tags. 
+
+### Lightweight Tags
+`git tag <name>` Dit soort tags zijn, zoals de naam al doet vermoeden, lightweight. Ze bevatten alleen een naam en een verwijzing. In tegenstelling tot...
+
+### Annotated tags
+...Annotated Tags. `git tag -a <name>` Die metadata bevatten, net als een commit: Auteur, email, de datum, en een _tagging message_. 
+
+## Versioning
+Git tags worden het meest gebruikt voor versioning. *Semantic Versioning* om precies te zijn. Een standaard protocol gebruikt in heel veel repositories om versies aan te geven. Meer hierover lees je in [dit artikel](https://semver.org/lang/nl/). In het kort volgt het <MAJOR>.<MINOR>.<PATCH>. 
+
+Waarin PATCH een kleine bug fix of andere veranderingen aangeeft die geen impact hebben op hoe de code gebruikt wordt. 
+
+MINOR daar en tegen beduid een nieuwe feature of functionaliteit die toegevoegd is. Er is iets toegevoegd, maar het breekt niets aan de oude code. Een gebruiker hoeft dus niks te veranderen aan haar code. De PATCH wordt weer teruggezet naar 0.
+
+MAJOR releases zijn voor significante veranderingen die de code kunnen breken. Features zijn verwijderd of substantieel veranderd.

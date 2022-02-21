@@ -136,3 +136,11 @@ Niemand werkt op de default - master / main - branch. Maar werkt op een aparte f
 
 ## Fork & Clone Workflow
 In plaats van één gecentraliseerde repository op Github; heeft elke developer een eigen repository op Github. Developers maken aanpassingen in hun eigen repository en pushen hun _forks_ naar de main repo door middel van pull requests. Deze workflow wordt vaak gebruikt in hele grote open-source projecten zoals React. Ook Forking is geen git feature, maar van Github zelf om samenwerking te faciliteren. 
+
+# Rebasing
+Rebasing wordt gebruikt voor twee doeleinden: Als een alternatief voor merging én voor het opschonen van je repository. 
+
+## Het verschil tussen `git rebase` en `git merge`
+Stel dat je werkt aan een zeer actief project waar meerdere keren per dag commits verschijnen op de main branch terwijl jij werkt aan een feature op een andere branch. Elke keer dat je merged, ontstaan er op jouw branch nieuwe _merge commits_ die je commit geschiedenis vervuilen. Rebasing, in plaats van merging, herschrijft de geschiedenis en propt je commits vooraan de commits van een andere branch. Je hebt nog steeds jouw commits met jouw aanpassingen, maar nu in een lineaire commit geschiedenis. `master-1, master-2, master-3, feature-1, feature-2, feature-3`. I.P.V: `master-1, feature-1-merge, master-2, feature-2-merge, master-3, feature-3`
+
+Eigenlijk worden je commits automatisch opnieuw gedaan door Git vanaf het eind van de andere branch. Dit herschrijft geschiedenis; dus zolang niemand anders de oude commits heeft kun je dit gebruiken. Anders wordt het een nachtmerrie.

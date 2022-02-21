@@ -2,8 +2,8 @@
 ![https://github.com/MelvinIdema/blok-tech/blob/main/wiki/CamScanner_02-07-2022_11.28n_1.jpg?raw=true](https://github.com/MelvinIdema/blok-tech/blob/main/wiki/CamScanner_02-07-2022_11.28n_1.jpg?raw=true)
 
 ### Job Stories
-1. Wanneer ik een huisdier wil wil ik weten of er adoptiedieren beschikbaar zijn zodat ik er één kan adopteren. 
-**2. Wanneer ik een huisdier adopteer wil ik zien welke bij mij passen zodat ik zeker weet dat het een succes is.**
+1. Wanneer ik een huisdier wil wil ik weten of er adoptiedieren beschikbaar zijn zodat ik er één kan adopteren.
+2. **Wanneer ik een huisdier adopteer wil ik zien welke bij mij passen zodat ik zeker weet dat het een succes is.**
 3. Wanneer ik een adoptiedier zoek wil ik kunnen filteren op filters zodat ik niet lang hoef te zoeken. 
 4. Wanneer ik een dier ter adoptie wil stellen wil ik snel een nieuw baasje vinden zodat het dier niet lang alleen is.
 5. Wanneer ik een adoptiedier zoek wil ik dieren aanbevolen krijgen zodat ik niet lang hoef te zoeken. 

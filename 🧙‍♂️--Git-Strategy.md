@@ -1,6 +1,6 @@
 Niet voor niets heeft deze pagina een tovenaartje 🧙‍♂️ als emoji. _Git_ kan namelijk nog wel eens aanvoelen als magie. In ieder geval voor mij. Zeker tijdens het lezen van de [Git Best Practices](https://sethrobertson.github.io/GitBestPractices) kwam ik erachter dat Git meer is dan commits, branches en repositories. _Diffing_, _stashing_, _rebasing_, _squashing_ en _tags_. Ik had werkelijk geen flauw benul. 
 
-Uitgelezen kans dus om eens wat dieper in Git te duiken. 
+Uitgelezen kans dus om eens wat dieper in Git te duiken. Aan de hand van een Udemy course: [Git & Github Bootcamp](https://www.udemy.com/course/git-and-github-bootcamp/) en als mooie bron erbij [Git from the bottom up](https://jwiegley.github.io/git-from-the-bottom-up).
 
 ## Typische Git Workflow
 Een typische Git workflow bestaat uit de 4 voornaamste commando's:

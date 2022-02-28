@@ -202,3 +202,5 @@ Echt handig wordt het bij het gebruik van tijd. Je kunt namelijk letterlijk tijd
 Stel je voor dat je een aantal commits gedaan hebt en toch niet blij bent met je aanpassingen. Gelukkig hebben we geleerd over de `git reset` command. Je doet `git log` en pakt een commit waarbij alles nog goed was. Je doet vervolgens `git reset --hard 93e33cf` en gaat terug naar die commit.
 
 Als je je nu toch weer bedenkt. Is die commit foetsie! `git log` geeft namelijk die commit niet meer. Gelukkig hebben we nu dus `git reflog show` om  de verdwenen commit te vinden. En vervolgens `git reset --hard <verdwenen commit>`.
+
+![Certificaat](https://udemy-certificate.s3.amazonaws.com/image/UC-6a33a4c6-4485-4205-bde7-7b7ef357f4ac.jpg)

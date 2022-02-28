@@ -190,3 +190,15 @@ Waarin PATCH een kleine bug fix of andere veranderingen aangeeft die geen impact
 MINOR daar en tegen beduid een nieuwe feature of functionaliteit die toegevoegd is. Er is iets toegevoegd, maar het breekt niets aan de oude code. Een gebruiker hoeft dus niks te veranderen aan haar code. De PATCH wordt weer teruggezet naar 0.
 
 MAJOR releases zijn voor significante veranderingen die de code kunnen breken. Features zijn verwijderd of substantieel veranderd.
+
+## Reflogs
+Reflogs staat voor _Reference Logs_. Logs die Git bijhoudt wanneer References worden geüpdate. Dus wanneer een tag, de HEAD of een branch veranderd. Bijvoorbeeld bij een nieuwe commit en het switchen van branches.
+
+Je kunt dit doen door eerst `git reflog show <ref>` te doen. Waarbij je de log in je terminal te zien krijgt. En vervolgens `git reflow <ref>@{x}` waarbij je dan een aantal keer terug kan gaan. Stel je voor dat je een commit doet. Switched van branch. Nog een commit. Weer switched van branch en vervolgens terug wilt naar je eerste commit. Dan zou je `git checkout HEAD@{1}` kunnen doen. Wil je bijvoorbeeld het verschil tussen de eerste en tweede commit zien. Dan kun je dit met een diff doen: `git diff HEAD@{1} HEAD{3}`. 
+
+Echt handig wordt het bij het gebruik van tijd. Je kunt namelijk letterlijk tijdreizen! Je kunt `git checkout master${1.week.ago}` doen om een week terug in de tijd te gaan en je werk toen ter tijd te bekijken!
+
+### Verdwenen Commits
+Stel je voor dat je een aantal commits gedaan hebt en toch niet blij bent met je aanpassingen. Gelukkig hebben we geleerd over de `git reset` command. Je doet `git log` en pakt een commit waarbij alles nog goed was. Je doet vervolgens `git reset --hard 93e33cf` en gaat terug naar die commit.
+
+Als je je nu toch weer bedenkt. Is die commit foetsie! `git log` geeft namelijk die commit niet meer. Gelukkig hebben we nu dus `git reflog show` om  de verdwenen commit te vinden. En vervolgens `git reset --hard <verdwenen commit>`.

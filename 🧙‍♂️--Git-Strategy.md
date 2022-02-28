@@ -2,10 +2,16 @@
 Inhoudsopgave:
 - Wat is GIT precies?
   - Inleiding Version Control Systems en populariteit GIT.
+  - Hashing
 - Blobs
 - Trees
 - Commits
 - De HEAD & Branching
+--->
+<!---
+# Wat is GIT precies?
+GIT is eigenlijk niets meer dan een database van
+Nadat *Linus Torvalds* op een hoop problemen stuitte bij het ontwikkelen van zijn open-source operating system _linux_ 
 --->
 
 Niet voor niets heeft deze pagina een tovenaartje 🧙‍♂️ als emoji. _Git_ kan namelijk nog wel eens aanvoelen als magie. In ieder geval voor mij. Zeker tijdens het lezen van de [Git Best Practices](https://sethrobertson.github.io/GitBestPractices) kwam ik erachter dat Git meer is dan commits, branches en repositories. _Diffing_, _stashing_, _rebasing_, _squashing_ en _tags_. Ik had werkelijk geen flauw benul. 

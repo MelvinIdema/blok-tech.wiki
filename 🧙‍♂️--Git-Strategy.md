@@ -18,6 +18,15 @@ Niet voor niets heeft deze pagina een tovenaartje 🧙‍♂️ als emoji. _Git_
 
 Uitgelezen kans dus om eens wat dieper in Git te duiken. Aan de hand van een Udemy course: [Git & Github Bootcamp](https://www.udemy.com/course/git-and-github-bootcamp/) en als mooie bron erbij [Git from the bottom up](https://jwiegley.github.io/git-from-the-bottom-up).
 
+## wat is Git eigenlijk?
+Git is, zoals het zichzelf noemt: _een fast, scalable, distributed revision control system_. Oorspronkelijk geschreven door **Linus Torvalds** in amper een maandje tijd nadat de _uber nerds_ flinke ruzie kregen over de Source Control Management (SCM) system die zij gebruikten voor het onderhouden van de Linux Kernel. BitKeeper, de SCM die zij toen ter tijd gebruikte, trok zijn gratis licentie terug na beschuldigen van het _reverse engineeren van de code_ door Andrew Tridgell. [[1]](https://en.wikipedia.org/wiki/Git)
+
+Als echte programmeur stroopte Linus Torvalds daarom zijn mouwen op om eens flink te gaan typen. Na een maand op zijn - [waarschijnlijk staandesk](https://www.youtube.com/watch?v=SOXeXauRAm0) - te hebben gewerkt was daar dan Git. En de programmeurs waren blij. En alles was goed. Amper een paar maanden later gaf Linus zijn project door aan **Junio Hamano** die, tot op de dag van vandaag, nog steeds een belangrijke rol speelt in de development van Git.
+
+
+## Oke, maar wat is Git eigenlijk?
+
+
 ## Typische Git Workflow
 Een typische Git workflow bestaat uit de 4 voornaamste commando's:
 ```

@@ -18,14 +18,27 @@ Niet voor niets heeft deze pagina een tovenaartje 🧙‍♂️ als emoji. _Git_
 
 Uitgelezen kans dus om eens wat dieper in Git te duiken. Aan de hand van een Udemy course: [Git & Github Bootcamp](https://www.udemy.com/course/git-and-github-bootcamp/) en als mooie bron erbij [Git from the bottom up](https://jwiegley.github.io/git-from-the-bottom-up).
 
-## wat is Git eigenlijk?
+## Wat is Git eigenlijk?
 Git is, zoals het zichzelf noemt: _een fast, scalable, distributed revision control system_. Oorspronkelijk geschreven door **Linus Torvalds** in amper een maandje tijd nadat de _uber nerds_ flinke ruzie kregen over de Source Control Management (SCM) system die zij gebruikten voor het onderhouden van de Linux Kernel. BitKeeper, de SCM die zij toen ter tijd gebruikte, trok zijn gratis licentie terug na beschuldigen van het _reverse engineeren van de code_ door Andrew Tridgell. [[1]](https://en.wikipedia.org/wiki/Git)
 
 Als echte programmeur stroopte Linus Torvalds daarom zijn mouwen op om eens flink te gaan typen. Na een maand op zijn - [waarschijnlijk staandesk](https://www.youtube.com/watch?v=SOXeXauRAm0) - te hebben gewerkt was daar dan Git. En de programmeurs waren blij. En alles was goed. Amper een paar maanden later gaf Linus zijn project door aan **Junio Hamano** die, tot op de dag van vandaag, nog steeds een belangrijke rol speelt in de development van Git.
 
-
 ## Oke, maar wat is Git eigenlijk?
+Met Git kun je dus [revisies](https://www.ensie.nl/betekenis/revisie) beheren in een zogehete _repository_. Een database van veranderingen. Git slaat niet het verschil van bestanden op; maar slaat voor elke aanpassing die _gecommit_ wordt een hele nieuwe versie van het bestand op in de _.git/objects_ map. Dat wordt ook wel een _blob_ genoemd. Die blob wordt vervolgens [gehashed](https://allesovercrypto.nl/blog/hash-simpele-uitleg) met sha1 tot een unieke 40 karakter tellende tekenreeks. Deze tekenreeks kun je zelf maken met het `git hash-object` command. Probeer maar eens: `echo "git" | git hash-object --stdin`. Je krijgt dan de tekenreeks: _5664e303b5dc2e9ef8e14a0845d9486ec1920afd_. Je creëert namelijk een unieke tekenreeks voor het woord "git".
 
+Deze blob wordt vervolgens in een _tree_ geplaatst. Een tree is eigenlijk heel simpel: Het is een lijst met bestanden en andere tree's. Eigenlijk precies zoals je map op een computer. Die bevat ook bestanden en andere mappen. 
+
+```
+blob 5664e303b5dc2e9ef8e14a0845d9486ec1920afd git.txt
+tree 3b18e512dba79e4c8300dd08aeb37f8e728b8dad css/
+```
+
+En deze tree, wordt weer gekoppeld aan een _commit_. Die dus eigenlijk niets meer is dan een verwijzing naar een tree met weer verwijzingen naar blobs. Maar dan met een stukje tekst erbij. Én, een verwijzing naar een vorige commit! Zo kan Git makkelijk de geschiedenis van commits uitvogelen. Want elke commit verwijst naar een vorige commit. En zo niet, dan is dat de allereerste commit. 
+
+### En dan heb je nog branches
+Hoe weet Git dan welke commit de meest recentste is? Daar komt branching bij kijken. Dat is een heel simpel bestandje met een verwijzing naar zo'n eerdergenoemde _hash_. Dat bestandje wordt opgeslagen in `.git/refs/heads/` en die kun jij weer aanroepen met `git switch <branchnaam>`. Zo heb je eigenlijk een verwijzing naar een verwijzing naar een verwijzing naar een blob.
+
+En dat is waarom Git soms ook wel "light-weight" genoemd wordt. En waarom Git eigenlijk rete simpel blijkt. Maar moeilijk lijkt door al die tientallen commands en vage termen als _rebase_, _squashing_, _stashing_ etc.
 
 ## Typische Git Workflow
 Een typische Git workflow bestaat uit de 4 voornaamste commando's:
@@ -47,7 +60,6 @@ git log
 Laat alle gedane commits zien.
 
 ## Atomic Commits
-
 Aangezien Git al meer dan 15 jaar bestaat en wij programmeurs standaarden fantastisch vinden ontkomt ook de `git commit` niet aan deze standaarddrang. 
 
 Zo moet een commit zich focussen op maar 1 ding: Een bug, een feature of een fix. Zodat, wanneer je bijvoorbeeld terug moet naar een commit of een commit moet ongedaan maken je niet allerlei randzaken daarbij ook ongedaan maakt. 
@@ -58,6 +70,8 @@ Daarnaast is er veel discussie over het gebruik van de tegenwoordige tijd vs de 
 ```
 Change 🧙‍♂️ Git Strategy wiki page
 ```
+
+# Samenvatting Git and Github Bootcamp
 
 ### Whoops, you've made a mistake
 Door `--amend` (letterlijke vertaling: wijzigen) kun je de vorige commit wijzigen. Dit is handig bij het vergeten van een bestand of als er nog een kleine fix in je feature nodig was.

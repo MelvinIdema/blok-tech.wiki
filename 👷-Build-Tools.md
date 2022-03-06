@@ -1,6 +1,6 @@
 Once up on a time... In een ver, donker verleden. Was er een heldhaftige library die het web domineerde. Herkenbaar aan haar simpele, maar doeltreffende `$("#myId")` selector. jQuery inderdaad. \*[*DJ Rewind Scratch Sound*](https://www.youtube.com/watch?v=pxsC1z_EYDg)\*. Of toch niet zo'n ver verleden. Want jQuery wordt nog steeds door ~80% van de 10 miljoen populairste websites gebruikt. Een shockerend aantal in het licht van het huidige front-end klimaat. Waar Build Tools, door de opkomst van Node, een enorme rol spelen. Hoe je eerst, zoals bij jQuery, simpel een javascript bestandje inlaadde: `<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>` is een project met honderden packages van NPM die gebundeld worden door een Bundler als [Webpack](https://webpack.js.org/) de normaalste zaak van de wereld. En om de nieuwste Javascript functies te gebruiken, efficiënter CSS te schrijven en dynamisch HTML te bouwen zijn PreProcessors als [Babel](https://babeljs.io/), [Sass](https://sass-lang.com/) en [Pug](https://pugjs.org/) vaste gasten in het arsenaal van de moderne front-ender.
 
-In dit artikel ga ik die zogenoemde "Build tools" onderzoeken, maar wel met een vooroordeel. Want ik heb Webpack, als populairste bundler in het Javascript landschap, al vaker gebruikt. En in m'n onderzoek naar [Templating Engines](https://github.com/MelvinIdema/blok-tech/wiki/%F0%9F%8F%8E-Templating-Engines) stuitte ik op een voor mij onbekende bundler: [Vite](https://vitejs.dev/). Maar eerst:
+In dit artikel ga ik die zogenoemde "Build tools" onderzoeken. In m'n onderzoek naar [Templating Engines](https://github.com/MelvinIdema/blok-tech/wiki/%F0%9F%8F%8E-Templating-Engines) stuitte ik op een voor mij onbekende bundler: [Vite](https://vitejs.dev/). Die zou ik graag verder willen onderzoeken. Maar eerst:
 
 ## Wat is een Bundler eigenlijk?
 Om die vraag goed te kunnen beantwoorden moeten we toch wel even naar de [Webpack website](https://webpack.js.org/) aangezien dat een echte bundler is. En het plaatje op die website zegt eigenlijk al genoeg: Een bundler pakt al jouw Javascript en verpakt dat in een compact bestandje dat je zo kunt sturen naar je gebruikers. Maar ook kan het bijvoorbeeld jouw Sass naar gewone CSS compilen, minified het je gebruikte plaatjes, verwijderd het ongebruikte code en zelfs je templating engine als Pug of Handlebars. Dus: Het bundelt al jouw code. 
@@ -25,3 +25,5 @@ Na lang uitproberen ben ik tot de conclusie gekomen dat ik geen Bundler of extra
 - Een templating engine genaamd Mustache
 - Far stretched maar Nodemon beschouw ik ook als tool.
 - Prettier en ESLint
+
+Wellicht dat ik later wel een bundler nodig ga hebben. Bijvoorbeeld bij het verbinden met een Database. 

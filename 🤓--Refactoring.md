@@ -1,5 +1,78 @@
 De [refactoring opdracht](https://github.com/cmda-bt/pt-course-21-22/blob/main/week-4.md) komt eigenlijk heel gelegen. Mijn applicatie is zodanig gegroeid dat m'n serve.js bestand 135 lijnen betreft. En dat vond ik onoverzichtelijk worden. Ik had al geprobeerd wat logica te abstraheren. Zoals de database, authenticatie middleware en de authenticatie helper. Maar het werd erg onoverzichtelijk.
 
+## Authenticatie
+Na onderzoek gedaan te hebben kwam ik uit op JSON Web Tokens als een authenticatie methode in tegen stelling tot de, gesuggereerde, 'ouderwetse' methode van session cookies. Waarbij ik deze bronnen gebruikt heb:
+
+https://hackernoon.com/using-session-cookies-vs-jwt-for-authentication-sd2v3vci
+https://www.digitalocean.com/community/tutorials/nodejs-jwt-expressjs
+https://stackoverflow.com/questions/27978868/destroy-cookie-nodejs
+https://codeforgeek.com/refresh-token-jwt-nodejs-authentication/
+https://stackoverflow.com/questions/59511628/is-it-secure-to-store-a-refresh-token-in-the-database-to-issue-new-access-toke
+
+Na het aan de praat gekregen te hebben van JWT en een succesvol registratie & login feature te hebben gebouwd liep ik al gauw tegen de lamp. Want mijn implementatie voelde niet helemaal zoals het zou moeten. Dus heb ik een vraag gesteld op Stackoverflow:
+https://stackoverflow.com/questions/71382334/expressjs-authorization-with-jwt-is-this-correct
+
+Hier kwam al gauw naar voren dat mijn implementatie inderdaad niet helemaal klopte en eigenlijk gewoon een session cookie methode is met een JWT erin. Dus heb ik het herschreven naar Session Cookies met de `express-session` package. 
+
+Dit heeft m'n code trouwens ook enorm versimpeld. Van deze belachelijk grote middleware:
+```js
+import Log from '../services/Log.js';
+import jwt from 'jsonwebtoken';
+import Auth from '../services/Auth.js';
+
+function authenticateToken(req, res, next) {
+  const token = req.cookies.token;
+  const refreshToken = req.cookies.refreshToken;
+
+  if (token === null) return res.redirect('/login');
+
+  try {
+    const verified = jwt.verify(token, process.env.TOKEN_SECRET);
+    if (verified) {
+      req.token = verified;
+      return next();
+    }
+  } catch (err) {
+    try {
+      const refreshInDb = Auth.refreshTokens.find(
+        (token) => token === refreshToken
+      );
+      const refreshVerified =
+        refreshInDb &&
+        jwt.verify(refreshToken, process.env.REFRESHTOKEN_SECRET);
+      const newToken = jwt.sign(
+        { email: refreshVerified.email },
+        process.env.TOKEN_SECRET,
+        { expiresIn: 20 }
+      );
+      res.cookie('token', newToken, { maxAge: 900000, httpOnly: true });
+      return next();
+    } catch (err) {
+      Log(err);
+      return res.redirect('/user/login');
+    }
+  }
+}
+
+export default authenticateToken;
+```
+
+Naar dit kleine functietje:
+```js
+import Log from '../services/Log.js';
+
+function authenticated(req, res, next) {
+  try {
+    if (!req.session.email) return res.redirect('/user/login');
+    next();
+  } catch (err) {
+    Log(err);
+  }
+}
+
+export default authenticated;
+```
+
 ## 143 -> 35
 Door gebruik te maken van de [**M**odel **V**iew **C**ontroller](https://www.patterns.dev/posts/classic-design-patterns/#MVC%20For%20JavaScript%20Developers) heb ik de lijntjes in serve.js drastisch kunnen verlagen. En alles netjes in mappen kunnen verdelen. Het is een beetje veel om de before & after hier te laten zien. Dus ik verwijs graag naar release week-3 en week-4 om het verschil te kunnen zien. 
 

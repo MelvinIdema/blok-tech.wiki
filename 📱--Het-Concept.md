@@ -1,5 +1,5 @@
 ### Brainstorm
-![https://github.com/MelvinIdema/blok-tech/blob/main/wiki/CamScanner_02-07-2022_11.28n_1.jpg?raw=true](https://github.com/MelvinIdema/blok-tech/blob/main/wiki/CamScanner_02-07-2022_11.28n_1.jpg?raw=true)
+<img src="https://github.com/MelvinIdema/blok-tech/blob/main/wiki/CamScanner_02-07-2022_11.28n_1.jpg?raw=true" width="400px" align="center"/>
 
 ### Job Stories
 1. Wanneer ik een huisdier wil wil ik weten of er adoptiedieren beschikbaar zijn zodat ik er één kan adopteren.
@@ -47,19 +47,27 @@ Het concept is niet nieuw en al vaker geprobeerd. Zo heb je bijvoorbeeld een Lit
 
 Helaas laat mijn Litouws te weten over; had ik toch maar m'n tijd in Litouws gestopt in plaats van Spaans. 
 
-![https://github.com/MelvinIdema/blok-tech/blob/main/wiki/IMG_6995.PNG?raw=true](https://github.com/MelvinIdema/blok-tech/blob/main/wiki/IMG_6995.PNG?raw=true)
+<img src="https://github.com/MelvinIdema/blok-tech/blob/main/wiki/IMG_6995.PNG?raw=true" width="250px" align="left"/>
 
 Hun onboarding is erg on-point - denk ik. Duidelijke illustraties die zelfs voor een lompe Hollander als ik laten weten hoe de app werkt. 
 
-![https://github.com/MelvinIdema/blok-tech/blob/main/wiki/IMG_6996.PNG?raw=true](https://github.com/MelvinIdema/blok-tech/blob/main/wiki/IMG_6996.PNG?raw=true)
+<br>
+
+<img src="https://github.com/MelvinIdema/blok-tech/blob/main/wiki/IMG_6996.PNG?raw=true" width="250px" align="left"/>
+
 Volgens mij is dit scherm bedoeld om een keuze te maken tussen kates en sunys. De duidelijke illustraties zijn echt een uitkomst hier; anders had ik nooit kunnen raden wat een suny is. In ieder geval gaan we daar voor.
 
-![https://github.com/MelvinIdema/blok-tech/blob/main/wiki/IMG_6997.PNG?raw=true](https://github.com/MelvinIdema/blok-tech/blob/main/wiki/IMG_6997.PNG?raw=true)
+<br>
+
+<img src="https://github.com/MelvinIdema/blok-tech/blob/main/wiki/IMG_6997.PNG?raw=true" width="250px" align="left"/>
+
 Nu komt het swipen! Helaas kan ik de lieve beestjes niet echt adopteren. Maar ik zie hier wel gelijk een verbetering. De app ademt namelijk niet en de knoppen zouden ook wel wat groter mogen. De tinder-like swipe gestures voelen wel heel natuurlijk. Maar alles valt of staat met de foto van het beestje. Mocht er geen dure fotograaf in het asiel zijn kan dit echt wel zorgen voor minder "likes". 
 
 Verder hoef ik eigenlijk niets in te vullen over mijzelf. Wellicht onhandig voor het asiel; hoe weet je of dit baasje ook echt bij het beestje past?
 
 Al met al is de onboarding iets waar ik van kan leren en de duidelijke illustraties zijn ook een must. Maar mag het geheel iets meer gericht op het toekomstige baasje. Want ook de asieldieren hebben eisen!
+
+<br><br><br><br><br><br>
 
 ### Wireframe Sketches
 ![https://github.com/MelvinIdema/blok-tech/blob/main/wiki/CamScanner%2002-16-2022%2016.00n_1.jpg?raw=true](https://github.com/MelvinIdema/blok-tech/blob/main/wiki/CamScanner%2002-16-2022%2016.00n_1.jpg?raw=true)
